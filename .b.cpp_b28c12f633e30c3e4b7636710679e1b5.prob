@@ -1,0 +1,1 @@
+{"name":"Local: b","url":"/mnt/c/CPH.cpp/CPH.cpp/.cph/b.cpp","tests":[{"id":1754482196190,"input":"1\n9\n2 7 4 4 6 7 4 2 4","output":"35"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/mnt/c/CPH.cpp/CPH.cpp/.cph/b.cpp","group":"local","local":true}
